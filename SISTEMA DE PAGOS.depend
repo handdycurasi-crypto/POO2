@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1777302562 source:c:\users\vanskort\desktop\archivos c++\sistema de pagos\main.cpp
+	<iostream>
+	<vector>
+	<string>
+
